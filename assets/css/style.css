@@ -46,7 +46,7 @@ body {
 img { max-width: 100%; display: block; height: auto; }
 h1, h2, h3 { color: var(--ink); line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.02em; }
 p { margin: 0 0 1em; }
-ul { margin: 0; padding: 0; list-style: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
 a { color: var(--accent-deep); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -191,6 +191,7 @@ a:hover { text-decoration: underline; }
 }
 .section-title { font-size: clamp(1.6rem, 4vw, 2.1rem); font-weight: 700; }
 .section-intro { color: var(--muted); max-width: 60ch; margin-bottom: 36px; }
+.section-outro { margin: 32px 0 0; }
 .prose { max-width: 66ch; }
 .prose p { color: var(--ink-soft); }
 
@@ -352,4 +353,104 @@ a:hover { text-decoration: underline; }
   body { background: #fff; }
   .section, .hero { padding: 20px 0; }
   .card, .skill-group, .stat { break-inside: avoid; box-shadow: none; }
+}
+
+/* ============================================================
+   SUB-PAGE PATTERNS
+   Used by case-studies.html. Kept here rather than in a second
+   stylesheet so there is one source of truth for the design.
+   ============================================================ */
+
+/* ---------- Sub-page hero ---------- */
+.page-hero { padding: 56px 0 8px; }
+.page-hero h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); font-weight: 700; }
+.page-hero .lead { margin-bottom: 0; }
+
+.breadcrumb { margin-bottom: 22px; font-size: .88rem; }
+.breadcrumb ol { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.breadcrumb li { color: var(--muted); }
+.breadcrumb li + li::before { content: "/"; margin-right: 8px; color: var(--line); }
+.breadcrumb a { color: var(--muted); }
+.breadcrumb a:hover { color: var(--accent-deep); }
+.breadcrumb [aria-current="page"] { color: var(--ink); }
+
+/* ---------- Thematic divider between case studies ---------- */
+.rule {
+  height: 1px; border: 0; margin: 0;
+  background: linear-gradient(to right, transparent, var(--line) 12%, var(--line) 88%, transparent);
+}
+
+/* ---------- Case study ---------- */
+.case-study { padding: 64px 0; }
+
+.case-head { margin-bottom: 28px; max-width: 68ch; }
+.case-kind {
+  display: inline-block;
+  font-size: .74rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--accent-deep); background: var(--accent-wash);
+  padding: 5px 11px; border-radius: 100px; margin-bottom: 14px;
+}
+.case-head h2 { font-size: clamp(1.45rem, 3.6vw, 1.95rem); font-weight: 700; }
+.case-summary { font-size: 1.05rem; color: var(--muted); margin-bottom: 0; }
+
+/* Two-column body: narrative alongside media. Stacks on small screens. */
+.case-grid { display: grid; gap: 32px; align-items: start; }
+
+.case-body h3 {
+  font-size: .82rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--muted); margin: 28px 0 8px;
+}
+.case-body h3:first-child { margin-top: 0; }
+.case-body p { color: var(--ink-soft); }
+.case-body p:last-child { margin-bottom: 0; }
+
+/* Outcome list with accent ticks */
+.outcomes { display: grid; gap: 10px; margin: 0; }
+.outcomes li { position: relative; padding-left: 28px; color: var(--ink-soft); }
+.outcomes li::before {
+  content: ""; position: absolute; left: 0; top: .45em;
+  width: 16px; height: 9px;
+  border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+}
+
+/* Facts panel */
+.case-facts {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px; box-shadow: var(--shadow-sm); margin: 0 0 24px;
+}
+.case-facts div + div { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.case-facts dt {
+  font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 4px;
+}
+.case-facts dd { margin: 0; color: var(--ink); font-size: .93rem; }
+
+/* Figures */
+.case-figure { margin: 0 0 24px; }
+.case-figure img {
+  width: 100%; border-radius: var(--radius);
+  border: 1px solid var(--line); box-shadow: var(--shadow-sm); background: var(--surface);
+}
+.case-figure figcaption { margin-top: 10px; font-size: .84rem; color: var(--muted); }
+.case-figure.is-empty img { display: none; }
+.case-figure.is-empty .figure-placeholder {
+  display: grid; place-items: center; aspect-ratio: 16 / 10;
+  border: 1px dashed var(--line); border-radius: var(--radius);
+  background: var(--surface); color: var(--muted); font-size: .85rem; text-align: center; padding: 16px;
+}
+.figure-placeholder { display: none; }
+
+/* Links out of a case study */
+.case-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+/* Media column spacing when a video sits under a figure */
+.case-media > * + * { margin-top: 24px; }
+.case-media .video-card h3 { text-transform: none; letter-spacing: normal; color: var(--ink); font-size: .98rem; margin: 12px 0 4px; }
+
+@media (min-width: 900px) {
+  .case-grid { grid-template-columns: 1.15fr .85fr; gap: 48px; }
+  /* Add class="case-study case-flip" to swap the media to the left */
+  .case-flip .case-grid { grid-template-columns: .85fr 1.15fr; }
+  .case-flip .case-media { order: -1; }
 }

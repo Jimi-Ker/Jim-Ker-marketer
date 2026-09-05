@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- EDIT ME: page title and description for this page specifically -->
+<title>Case studies — Jim Ker</title>
+<meta name="description" content="Worked examples of AI enablement in marketing: the problem, the approach, and what actually changed. Case studies from Jim Ker.">
+<link rel="canonical" href="https://jimker-marketer.co.uk/case-studies.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Case studies — Jim Ker">
+<meta property="og:description" content="Worked examples of AI enablement in marketing: the problem, the approach, and what changed.">
+<meta property="og:url" content="https://jimker-marketer.co.uk/case-studies.html">
+<meta property="og:image" content="https://jimker-marketer.co.uk/assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234A9FE0'/><text x='50' y='68' font-size='52' font-family='system-ui,sans-serif' font-weight='700' fill='white' text-anchor='middle'>JK</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============================================================
+     SITE HEADER
+     NOTE: this block is duplicated in index.html. There is no
+     build step, so if you change a nav link, change it in both
+     files. The links point back to index.html anchors because
+     this is a sub-page.
+     ============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">JK</span>
+      <span class="brand-name">Jim Ker</span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#work">Tools</a></li>
+        <li><a href="case-studies.html" class="is-active" aria-current="page">Case studies</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm nav-cta" href="assets/cv/jim-ker-cv.pdf" download>Download CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HERO
+       ========================================================== -->
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><span aria-current="page">Case studies</span></li>
+        </ol>
+      </nav>
+
+      <p class="section-eyebrow">Example work</p>
+      <h1 id="page-title">Case studies</h1>
+      <p class="lead">
+        <!-- EDIT ME: one or two sentences framing what these examples show. -->
+        Worked examples of AI enablement in marketing — the problem as it arrived,
+        what I built, and what measurably changed afterwards. Each one is real work,
+        with the commercially sensitive detail removed.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       JUMP LINKS
+       Delete this <nav> if you only have one or two case studies.
+       ========================================================== -->
+  <section class="section" style="padding-top: 28px; padding-bottom: 0;" aria-label="Jump to a case study">
+    <div class="wrap">
+      <ul class="tags">
+        <li><a href="#case-brief-builder">Campaign Brief Builder</a></li>
+        <li><a href="#case-repurposing">Content Repurposing Agent</a></li>
+        <li><a href="#case-finance-log">3TD Finance Log</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CASE STUDY 1
+       To add another: copy everything from <article> to </article>,
+       change the id and the heading id, and add a <hr class="rule">
+       between them. Add class="case-flip" to the <article> to put
+       the media column on the left instead of the right.
+       ========================================================== -->
+  <article class="case-study" id="case-brief-builder" aria-labelledby="case-1-title">
+    <div class="wrap">
+
+      <header class="case-head">
+        <p class="case-kind">Claude Skill · Marketing operations</p>
+        <h2 id="case-1-title">Campaign Brief Builder</h2>
+        <p class="case-summary">
+          <!-- EDIT ME: the whole case study in one sentence. -->
+          Turning a scrappy stakeholder request into a structured, agreed campaign
+          brief in under an hour instead of two days.
+        </p>
+      </header>
+
+      <div class="case-grid">
+
+        <!-- ---- Narrative column ---- -->
+        <div class="case-body">
+          <h3>The challenge</h3>
+          <p>
+            Campaign requests arrived from the business in every possible shape — a
+            forwarded email, a corridor conversation, half a slide. Each one needed a
+            marketer to chase the missing detail before any work could start, and no
+            two briefs came back in the same format. The delay was rarely the writing;
+            it was the four days of back-and-forth before writing could begin.
+          </p>
+
+          <h3>The approach</h3>
+          <p>
+            I built a Claude skill that interrogates a raw request the way an
+            experienced marketer would: what is the audience, what is the proposition,
+            what does success look like, what is genuinely fixed versus assumed. Where
+            the answer is missing it asks rather than inventing, and it refuses to
+            produce a brief with an unanswered measurement section.
+          </p>
+          <p>
+            The output is the team's existing brief template, so nothing downstream had
+            to change. Adoption was the point — a better format nobody uses is worth
+            nothing.
+          </p>
+
+          <h3>What changed</h3>
+          <ul class="outcomes">
+            <!-- EDIT ME: outcomes you can stand behind in an interview. -->
+            <li>Brief turnaround cut from around two days to under an hour.</li>
+            <li>Every brief now arrives with a measurement section completed.</li>
+            <li>Adopted by four teams without formal training, off the README alone.</li>
+          </ul>
+
+          <div class="case-links">
+            <!-- EDIT ME: real links, or delete a button you don't need -->
+            <a class="btn btn-primary" href="https://github.com/Jimi-Ker/REPO-NAME">View on GitHub</a>
+            <a class="btn btn-ghost" href="#case-repurposing">Next case study</a>
+          </div>
+        </div>
+
+        <!-- ---- Media column ---- -->
+        <div class="case-media">
+
+          <dl class="case-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design, build and rollout</dd>
+            </div>
+            <div>
+              <dt>Built with</dt>
+              <dd>Claude Code, Claude Skills, Markdown templates</dd>
+            </div>
+            <div>
+              <dt>Timeframe</dt>
+              <dd>Three weeks, part-time</dd>
+            </div>
+          </dl>
+
+          <figure class="case-figure">
+            <!-- EDIT ME: assets/img/case-1.jpg — a screenshot, ~1200px wide -->
+            <img src="assets/img/case-1.jpg"
+                 alt="The brief builder asking a follow-up question about campaign measurement"
+                 width="1200" height="750" loading="lazy"
+                 onerror="this.closest('.case-figure').classList.add('is-empty')">
+            <span class="figure-placeholder" aria-hidden="true">Add assets/img/case-1.jpg</span>
+            <figcaption>The skill refusing to proceed until the measurement section is answered.</figcaption>
+          </figure>
+
+          <div class="video-card">
+            <button class="video-embed" data-video-id="REPLACE_ID"
+                    aria-label="Play: Campaign Brief Builder walkthrough">
+              <img src="assets/img/case-1-video.jpg" alt="" width="640" height="360" loading="lazy"
+                   onerror="this.closest('.video-embed').classList.add('is-empty')">
+              <span class="play-button" aria-hidden="true"></span>
+            </button>
+            <h3>Two-minute walkthrough</h3>
+            <p class="video-meta">Screen recording · 2 min</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <hr class="rule">
+
+  <!-- ==========================================================
+       CASE STUDY 2  (media on the left — note case-flip)
+       ========================================================== -->
+  <article class="case-study case-flip" id="case-repurposing" aria-labelledby="case-2-title">
+    <div class="wrap">
+
+      <header class="case-head">
+        <p class="case-kind">Agent · Content</p>
+        <h2 id="case-2-title">Content Repurposing Agent</h2>
+        <p class="case-summary">
+          One long-form asset in, a full set of on-brand channel assets out, with a
+          human review gate at every step.
+        </p>
+      </header>
+
+      <div class="case-grid">
+
+        <div class="case-body">
+          <h3>The challenge</h3>
+          <p>
+            A single research report was taking a fortnight to break down into social
+            posts, emails and landing copy — and by the time it was done the moment had
+            passed. The bottleneck was not ideas but the mechanical work of rewriting
+            the same argument for six different contexts while keeping brand voice intact.
+          </p>
+
+          <h3>The approach</h3>
+          <p>
+            An agent that reads the source asset once, proposes a channel plan, then
+            drafts each asset in sequence — pausing for a human decision before moving
+            on. The brand voice guide is loaded as context rather than described in the
+            prompt, so it stays consistent as the guide evolves.
+          </p>
+          <p>
+            The review gates were the design decision that mattered. An agent that
+            produces twenty assets nobody trusts has saved no time at all.
+          </p>
+
+          <h3>What changed</h3>
+          <ul class="outcomes">
+            <li>Six times more channel assets produced per campaign.</li>
+            <li>Turnaround down from a fortnight to two days.</li>
+            <li>Brand-voice review rejections fell sharply after the guide moved into context.</li>
+          </ul>
+
+          <div class="case-links">
+            <a class="btn btn-ghost" href="index.html#contact">Ask me about this one</a>
+          </div>
+        </div>
+
+        <div class="case-media">
+
+          <dl class="case-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Concept, build, team training</dd>
+            </div>
+            <div>
+              <dt>Built with</dt>
+              <dd>Claude Code, sub-agents, brand voice context files</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Internal — not publicly available</dd>
+            </div>
+          </dl>
+
+          <figure class="case-figure">
+            <img src="assets/img/case-2.jpg"
+                 alt="The agent's proposed channel plan awaiting human approval"
+                 width="1200" height="750" loading="lazy"
+                 onerror="this.closest('.case-figure').classList.add('is-empty')">
+            <span class="figure-placeholder" aria-hidden="true">Add assets/img/case-2.jpg</span>
+            <figcaption>The review gate: nothing is drafted until the channel plan is approved.</figcaption>
+          </figure>
+
+          <div class="video-card">
+            <button class="video-embed" data-video-id="REPLACE_ID"
+                    aria-label="Play: Content Repurposing Agent demo">
+              <img src="assets/img/case-2-video.jpg" alt="" width="640" height="360" loading="lazy"
+                   onerror="this.closest('.video-embed').classList.add('is-empty')">
+              <span class="play-button" aria-hidden="true"></span>
+            </button>
+            <h3>Agent demo</h3>
+            <p class="video-meta">Workshop excerpt · 6 min</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <hr class="rule">
+
+  <!-- ==========================================================
+       CASE STUDY 3
+       ========================================================== -->
+  <article class="case-study" id="case-finance-log" aria-labelledby="case-3-title">
+    <div class="wrap">
+
+      <header class="case-head">
+        <p class="case-kind">Desktop app · Operations</p>
+        <h2 id="case-3-title">3TD Finance Log</h2>
+        <p class="case-summary">
+          Replacing a sprawling monthly spreadsheet with a desktop app for job
+          logging, invoicing and reporting.
+        </p>
+      </header>
+
+      <div class="case-grid">
+
+        <div class="case-body">
+          <h3>The challenge</h3>
+          <p>
+            A monthly workbook had grown organically for years: formulas referencing
+            deleted rows, three competing copies, and a reconciliation process that took
+            most of a day and produced a different answer depending on who ran it.
+          </p>
+
+          <h3>The approach</h3>
+          <p>
+            Rather than fix the spreadsheet, I rebuilt it as a small Electron desktop
+            app — structured data, validation on entry, and reporting generated rather
+            than assembled by hand. Built end to end with Claude Code, which made a
+            project of this size realistic alongside a day job.
+          </p>
+
+          <h3>What changed</h3>
+          <ul class="outcomes">
+            <li>Monthly reconciliation down from most of a day to minutes.</li>
+            <li>One source of truth instead of three divergent workbooks.</li>
+            <li>Invoice errors from stale formula references eliminated.</li>
+          </ul>
+
+          <div class="case-links">
+            <a class="btn btn-primary" href="https://github.com/Jimi-Ker/3TD_Finance-Log">View on GitHub</a>
+          </div>
+        </div>
+
+        <div class="case-media">
+
+          <dl class="case-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Sole build</dd>
+            </div>
+            <div>
+              <dt>Built with</dt>
+              <dd>Electron, TypeScript, Vite, Claude Code</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Public repository</dd>
+            </div>
+          </dl>
+
+          <figure class="case-figure">
+            <img src="assets/img/case-3.jpg"
+                 alt="The finance log app showing the monthly job entry screen"
+                 width="1200" height="750" loading="lazy"
+                 onerror="this.closest('.case-figure').classList.add('is-empty')">
+            <span class="figure-placeholder" aria-hidden="true">Add assets/img/case-3.jpg</span>
+            <figcaption>Monthly job entry, with validation replacing free-text cells.</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <hr class="rule">
+
+  <!-- ==========================================================
+       CLOSING CTA
+       ========================================================== -->
+  <section class="section contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <h2 id="cta-title">Want the detail?</h2>
+        <p>
+          Happy to talk through any of these properly — including the parts that
+          didn't work first time.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:hello@jimker-marketer.co.uk">Email me</a>
+          <a class="btn btn-ghost" href="index.html">Back to home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span id="year">2026</span> Jim Ker</p>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">LinkedIn</a></li>
+        <li><a href="https://github.com/Jimi-Ker">GitHub</a></li>
+        <li><a href="assets/cv/jim-ker-cv.pdf" download>CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

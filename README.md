@@ -8,8 +8,9 @@ no dependencies. Edit a file, commit, and GitHub Pages publishes it.
 ## Structure
 
 ```
-index.html              all page content, marked with EDIT ME comments
-assets/css/style.css    all styling; design tokens at the top under :root
+index.html              homepage, marked with EDIT ME comments
+case-studies.html       example work / case studies page
+assets/css/style.css    all styling for both pages; tokens at the top under :root
 assets/js/main.js       mobile nav, scroll spy, reveal, click-to-load video
 assets/cv/              your CV PDF
 assets/img/             headshot, video thumbnails, social share image

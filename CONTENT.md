@@ -11,6 +11,8 @@ site is yours. Nothing here needs a build step — edit, save, commit, done.
 | Headshot | `assets/img/portrait.jpg` | Square, ~800×800, compressed under ~300KB. Until it exists you'll see a dashed placeholder. |
 | Video thumbnails | `assets/img/video-1.jpg`, `video-2.jpg`, `video-3.jpg` | 16:9, 1280×720. |
 | Social share image | `assets/img/og-card.jpg` | 1200×630. Shows when the link is posted to LinkedIn. Optional. |
+| Case study images | `assets/img/case-1.jpg`, `case-2.jpg`, `case-3.jpg` | ~1200×750. Screenshots work well. |
+| Case study video thumbs | `assets/img/case-1-video.jpg`, `case-2-video.jpg` | 16:9, 1280×720. |
 
 ## 2. Lines to edit in `index.html`
 
@@ -33,7 +35,29 @@ Every spot is marked with an `EDIT ME` comment. In order down the file:
       visitor clicks play, so the page stays fast and no tracking fires early.
 - [ ] **`jim-ker-cv.pdf`** — only if you name your CV file something else.
 
-## 3. Writing the tool cards
+## 3. Lines to edit in `case-studies.html`
+
+Same `EDIT ME` convention. Each case study is one `<article class="case-study">`
+block, separated by `<hr class="rule">`.
+
+- [ ] **Page `<title>` and description.**
+- [ ] **Page intro** — one or two sentences framing what the examples show.
+- [ ] **Jump links** — the tag row near the top. Delete the whole `<nav>` if you
+      only have one or two case studies.
+- [ ] **Each case study** — heading, one-sentence summary, the three narrative
+      sections (challenge / approach / what changed), the facts panel (role,
+      built with, timeframe or status), image, optional video, and links out.
+- [ ] **Video IDs** — same `REPLACE_ID` swap as the homepage.
+
+To add a case study: copy an entire `<article>` block, change its `id` and the
+`id` on its `<h2>` (they must stay unique and match the `aria-labelledby`), and
+put a `<hr class="rule">` between it and its neighbour.
+
+To alternate the layout, add `case-flip` to the article's class — that puts the
+image column on the left instead of the right on desktop. Alternating them reads
+better than three identical rows.
+
+## 4. Writing the tool cards
 
 The cards carry most of the weight. A pattern that reads well:
 
@@ -45,16 +69,18 @@ The cards carry most of the weight. A pattern that reads well:
 If a tool is internal and can't be linked, keep the card and set the link to `#`
 with the badge reading `Internal`. Showing the shape of the work still counts.
 
-## 4. Before you publish
+## 5. Before you publish
 
-- [ ] Search the file for `REPLACE_ID`, `REPO-NAME` and `YOUR-LINKEDIN` — no hits left.
+- [ ] Search **both** HTML files for `REPLACE_ID`, `REPO-NAME` and `YOUR-LINKEDIN` — no hits left.
 - [ ] Open the CV PDF and confirm no home address or personal mobile.
 - [ ] Check anything referencing your employer is fine to publish. Named tools
       built at work, internal metrics and client names are the usual snags —
       when in doubt, describe the tool generically and drop the number.
-- [ ] View it on your phone. The nav collapses to a menu button under 860px.
+- [ ] View both pages on your phone. The nav collapses to a menu button under 860px.
+- [ ] The header nav is duplicated in `index.html` and `case-studies.html` — if you
+      change a nav link, change it in both.
 
-## 5. Changing the look
+## 6. Changing the look
 
 All the colours live at the top of `assets/css/style.css` under `:root`. Change
 `--accent` and the whole site follows — buttons, links, tags, underlines, the
