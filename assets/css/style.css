@@ -162,3 +162,9 @@ a:hover { color: var(--ink); }
   .hero, .sec-head, .row, .contact { grid-template-columns: minmax(0, 1fr); }
   .latest li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
+
+/* Headshot (About, left column) */
+.about-side h2 { margin-bottom: 22px; }
+.portrait { margin: 0; width: min(260px, 100%); }
+.portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 22px; border: 1px solid var(--line); }
+.portrait figcaption { margin-top: 8px; font-size: .82rem; color: var(--muted); }
