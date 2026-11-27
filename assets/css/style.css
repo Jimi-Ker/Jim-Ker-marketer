@@ -454,3 +454,7 @@ a:hover { text-decoration: underline; }
   .case-flip .case-grid { grid-template-columns: .85fr 1.15fr; }
   .case-flip .case-media { order: -1; }
 }
+
+/* Single-column hero while there is no portrait image */
+.hero-inner.hero-solo { grid-template-columns: 1fr; }
+.hero-solo .hero-copy { max-width: 720px; }

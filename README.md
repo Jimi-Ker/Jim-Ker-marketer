@@ -9,11 +9,10 @@ no dependencies. Edit a file, commit, and GitHub Pages publishes it.
 
 ```
 index.html              homepage, marked with EDIT ME comments
-case-studies.html       example work / case studies page
 assets/css/style.css    all styling for both pages; tokens at the top under :root
 assets/js/main.js       mobile nav, scroll spy, reveal, click-to-load video
-assets/cv/              your CV PDF
-assets/img/             headshot, video thumbnails, social share image
+assets/cv/              (empty until a CV PDF is added)
+assets/img/             (empty until images are added)
 CNAME                   custom domain for GitHub Pages
 .nojekyll               tells Pages to serve files as-is
 robots.txt, sitemap.xml search engine basics
