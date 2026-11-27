@@ -25,6 +25,8 @@
 </head>
 <body>
 
+
+<div class="preview-banner" role="note">Layout preview with placeholder content. Not for publishing.</div>
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ============================================================
@@ -48,8 +50,10 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#work">Tools</a></li>
+        <li><a href="#latest">Latest</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+    <a class="btn btn-primary btn-sm nav-cta" href="#">Download CV</a>
     </nav>
   </div>
 </header>
@@ -61,7 +65,7 @@
        EDIT ME: your name, role line, and the two-sentence pitch.
        ========================================================== -->
   <section class="hero" id="home">
-    <div class="wrap hero-inner hero-solo">
+    <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="eyebrow">Digital Marketing Lead · Cox Automotive Europe</p>
         <h1>Marketing teams, made faster by AI.</h1>
@@ -71,10 +75,19 @@
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#work">View the work</a>
+          <a class="btn btn-ghost" href="#">Download CV</a>
         </div>
         <ul class="hero-links">
           <li><a href="https://github.com/Jimi-Ker">GitHub</a></li>
+          <li><a href="#">LinkedIn (placeholder)</a></li>
+          <li><a href="#">Email (placeholder)</a></li>
         </ul>
+      </div>
+
+      <div class="hero-portrait">
+        <img src="assets/img/portrait.jpg" alt="Portrait of Jim Ker" width="400" height="400"
+             onerror="this.closest('.hero-portrait').classList.add('is-empty')">
+        <span class="portrait-placeholder" aria-hidden="true">Headshot<br>placeholder</span>
       </div>
     </div>
   </section>
@@ -85,10 +98,13 @@
        what changed as a result.
        ========================================================== -->
   <section class="section" id="about">
-    <div class="wrap">
-      <p class="section-eyebrow">About</p>
-      <h2 class="section-title">What I actually do</h2>
-      <div class="prose">
+    <div class="wrap about-grid">
+      <div class="about-head">
+        <p class="section-eyebrow">About</p>
+        <h2 class="section-title">What I actually do</h2>
+      </div>
+      <div>
+        <div class="prose">
         <p>
           I lead digital marketing at Cox Automotive Europe, with a specific remit for
           AI enablement: finding where AI genuinely saves a team time, proving it on real
@@ -102,6 +118,12 @@
         <p>
           Below is some of what I've built, with more added as I go.
         </p>
+      </div>
+        <dl class="stats">
+          <div class="stat"><dt>Placeholder stat</dt><dd>00</dd></div>
+          <div class="stat"><dt>Placeholder stat</dt><dd>00</dd></div>
+          <div class="stat"><dt>Placeholder stat</dt><dd>00</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -162,22 +184,55 @@
       </p>
 
       <div class="card-grid">
-
-        
-        <article class="card">
-          <div class="card-top">
-            <span class="card-kind">Desktop App</span>
-            <span class="card-status">Public</span>
+        <article class="card card-row">
+          <div class="card-main">
+            <div class="card-top"><span class="card-kind">Desktop app</span><span class="card-status">Public</span></div>
+            <h3><a href="https://github.com/Jimi-Ker/3TD_Finance-Log">3TD Finance Log</a></h3>
+            <p>An Electron desktop app that replaced a sprawling monthly spreadsheet: job logging, invoicing and reporting in one place.</p>
           </div>
-          <h3><a href="https://github.com/Jimi-Ker/3TD_Finance-Log">3TD Finance Log</a></h3>
-          <p>
-            An Electron desktop app that replaced a sprawling monthly spreadsheet —
-            job logging, invoicing and reporting in one place.
-          </p>
-          <ul class="tags tags-sm"><li>Electron</li><li>TypeScript</li><li>Claude Code</li></ul>
+          <div class="card-side">
+            <ul class="tags tags-sm"><li>Electron</li><li>TypeScript</li><li>Claude Code</li></ul>
+            <p class="card-outcome"><strong>Outcome:</strong> placeholder, add a real result.</p>
+          </div>
+        </article>
+
+        <article class="card card-row">
+          <div class="card-main">
+            <div class="card-top"><span class="card-kind">Placeholder</span><span class="card-status">Public</span></div>
+            <h3>Placeholder tool name</h3>
+            <p>Two lines on what this tool does and who it is for. Placeholder text only.</p>
+          </div>
+          <div class="card-side">
+            <ul class="tags tags-sm"><li>Tag</li><li>Tag</li><li>Tag</li></ul>
+            <p class="card-outcome"><strong>Outcome:</strong> placeholder, add a real result.</p>
+          </div>
+        </article>
+
+        <article class="card card-row">
+          <div class="card-main">
+            <div class="card-top"><span class="card-kind">Placeholder</span><span class="card-status">Internal</span></div>
+            <h3>Placeholder tool name</h3>
+            <p>Two lines on what this tool does and who it is for. Placeholder text only.</p>
+          </div>
+          <div class="card-side">
+            <ul class="tags tags-sm"><li>Tag</li><li>Tag</li></ul>
+            <p class="card-outcome"><strong>Outcome:</strong> placeholder, add a real result.</p>
+          </div>
         </article>
 
       </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="latest">
+    <div class="wrap">
+      <p class="section-eyebrow">Latest</p>
+      <h2 class="section-title">What I'm working on</h2>
+      <ol class="latest">
+        <li><time datetime="2026-11">Nov 2026</time><div><h3>Placeholder update title</h3><p>One or two sentences on what changed, what you shipped or what you learned. Placeholder text only.</p></div></li>
+        <li><time datetime="2026-10">Oct 2026</time><div><h3>Placeholder update title</h3><p>One or two sentences on what changed, what you shipped or what you learned. Placeholder text only.</p></div></li>
+        <li><time datetime="2026-09">Sep 2026</time><div><h3>Placeholder update title</h3><p>One or two sentences on what changed, what you shipped or what you learned. Placeholder text only.</p></div></li>
+      </ol>
     </div>
   </section>
 
@@ -193,7 +248,9 @@
           you've seen here. The best place to find my work is GitHub.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/Jimi-Ker">See my GitHub</a>
+          <a class="btn btn-primary" href="#">Email me (placeholder)</a>
+          <a class="btn btn-ghost" href="#">Connect on LinkedIn (placeholder)</a>
+          <a class="btn btn-ghost" href="https://github.com/Jimi-Ker">GitHub</a>
         </div>
       </div>
     </div>
@@ -206,7 +263,9 @@
     <p>&copy; <span id="year">2026</span> Jim Ker</p>
     <nav aria-label="Footer">
       <ul class="footer-links">
+        <li><a href="#">LinkedIn</a></li>
         <li><a href="https://github.com/Jimi-Ker">GitHub</a></li>
+        <li><a href="#">CV</a></li>
       </ul>
     </nav>
   </div>
