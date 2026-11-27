@@ -16,6 +16,7 @@
   --accent:         #0F766E;   /* teal: buttons, links (5.5:1 with white text) */
   --accent-deep:    #0B5F59;   /* hover / pressed (7.1:1 on page) */
   --accent-wash:    #EAF6F4;   /* tinted fills */
+  --night:          #0E2F2C;   /* dark teal bands: white text 14.4:1 */
   --accent-2:       #6D4AE0;   /* violet: focus ring, link underlines, small accents (5.4:1) */
 
   /* Type */
@@ -282,9 +283,7 @@ a:hover { text-decoration: underline; }
 .video-embed:hover .play-button { transform: scale(1.08); background: #fff; }
 
 /* ---------- Contact ---------- */
-/* Soft teal-to-violet wash across the lower third: Tools fades to mint, Contact fades to lilac */
-#work { background: linear-gradient(180deg, var(--bg) 0%, #E3F3EF 100%); }
-.contact { padding-bottom: 90px; background: linear-gradient(180deg, #E3F3EF 0%, #E7E1F9 100%); }
+.contact { padding-bottom: 90px; }
 .contact-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
   padding: clamp(32px, 6vw, 60px); text-align: center; box-shadow: var(--shadow-sm);
@@ -457,12 +456,38 @@ a:hover { text-decoration: underline; }
   .case-flip .case-media { order: -1; }
 }
 
-/* Single-column hero while there is no portrait image */
-.hero-inner.hero-solo { grid-template-columns: 1fr; }
-.hero-solo .hero-copy { max-width: 720px; }
 
 /* Links inside running text carry an underline, not only a colour */
 .prose a, .section-intro a, .contact-card p a {
   text-decoration: underline; text-decoration-color: var(--accent-2);
   text-decoration-thickness: 2px; text-underline-offset: 3px;
 }
+
+/* ---------- Hero panel: the enablement sequence ---------- */
+.hero-panel {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  padding: clamp(22px, 4vw, 32px); box-shadow: var(--shadow-md); align-self: center;
+}
+.hero-panel h2 { font-size: 1.05rem; font-weight: 700; margin-bottom: 18px; }
+.steps { counter-reset: step; display: grid; gap: 18px; margin: 0 0 22px; }
+.steps li {
+  counter-increment: step; display: grid; grid-template-columns: 36px 1fr; gap: 14px;
+  align-items: start; color: var(--ink); font-weight: 550; line-height: 1.45;
+}
+.steps li::before {
+  content: counter(step); width: 36px; height: 36px; border-radius: 50%;
+  background: var(--accent-2); color: #fff; font-weight: 700;
+  display: grid; place-items: center;
+}
+.panel-note { margin: 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .93rem; }
+
+/* ---------- Dark teal bands (Skills, Contact, footer) ---------- */
+.section-dark { background: var(--night); }
+.section-dark .section-eyebrow { color: #B9A8FF; }
+.section-dark .section-title, .section-dark h2 { color: #fff; }
+.section-dark :focus-visible, .site-footer :focus-visible { outline-color: #B9A8FF; }
+.contact.section-dark { padding-bottom: 90px; }
+.site-footer { background: #0A2220; border-top: 1px solid rgba(255, 255, 255, .08); }
+.site-footer p, .site-footer .footer-links a { color: #B7D3CE; }
+.site-footer .footer-links a:hover { color: #fff; }
+.contact-card h2 { color: var(--ink); }
