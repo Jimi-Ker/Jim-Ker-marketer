@@ -282,7 +282,9 @@ a:hover { text-decoration: underline; }
 .video-embed:hover .play-button { transform: scale(1.08); background: #fff; }
 
 /* ---------- Contact ---------- */
-.contact { padding-bottom: 90px; }
+/* Soft teal-to-violet wash across the lower third: Tools fades to mint, Contact fades to lilac */
+#work { background: linear-gradient(180deg, var(--bg) 0%, #E3F3EF 100%); }
+.contact { padding-bottom: 90px; background: linear-gradient(180deg, #E3F3EF 0%, #E7E1F9 100%); }
 .contact-card {
   background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
   padding: clamp(32px, 6vw, 60px); text-align: center; box-shadow: var(--shadow-sm);
